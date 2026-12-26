@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_lower_bound"
+  ],
+  "enable_nanoda": false
+}

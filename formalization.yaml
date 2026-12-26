@@ -1,0 +1,25 @@
+schema_version: "0.4"
+title: "Linear Lower Bound for Koldobsky's Discrete Slicing Problem"
+description: >
+  Lean 4 formalization by Gemini Neon of the Alexander–Henk–Zvavitch (2017) linear lower bound
+  (KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_lower_bound from
+  google-deepmind/formal-conjectures): witnessed by the n-dimensional unit cross-polytope B_1^n
+  with explicit constant c = 1 / (2e), showing that the linear order O(n) in Koldobsky's discrete
+  slicing inequality is optimal up to a constant factor.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Paper/KoldobskyDiscreteSlicing.lean"
+  theorems:
+    - "KoldobskyDiscreteSlicing.koldobsky_discrete_slicing_lower_bound"
+references:
+  - "M. Alexander, M. Henk, and A. Zvavitch, A discrete version of Koldobsky's slicing inequality, Israel J. Math. 222 (2017), no. 1, 261-278."
+  - "A. Koldobsky, A sqrt(n) estimate for measures of hyperplane sections of convex bodies, Adv. Math. 254 (2014), 33-40."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
