@@ -1,4 +1,4 @@
-name = "enomoto-ota-ore-lean"
+name = "koldobsky-discrete-slicing-lower-bound-lean"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 
